@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Bomboclat Dog</title>
+<style>
+body { font-family: Arial, sans-serif; background: linear-gradient(to bottom, pink, white); text-align: center; padding: 20px; margin: 0; overflow-x: hidden; }
+nav button { margin: 10px; padding: 10px 20px; font-weight: bold; color: #ff3399; background: #fff; border: none; border-radius: 10px; cursor: pointer; }
+.section { display: none; padding: 20px; margin: 0 auto; text-align: center; max-width: 600px; }
+.active { display: block; }
+button:hover { transform: scale(1.05); transition: 0.2s; }
+@keyframes hearts{0% { transform: translateY(0); opacity: 0.5; } 100% { transform: translateY(-100vh); opacity: 0; }}
+.heart{position: fixed; bottom: 0; font-size: 120px; color: #ffb6c1; z-index: 9999; pointer-events: none; animation: hearts 12s linear forwards; opacity: 0.5;}
+img {border-radius:10px; margin:5px;}
+ol { padding-left: 20px; margin: 0 auto; text-align: left; }
+p { margin: 0; }
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+</style>
+<script>
+function showSection(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+function createHeart(){
+  if(Math.random() < 0.3){ // mniej serduszek, około 30% szansy
+    const heart = document.createElement('div');
+    heart.textContent = '❤️';
+    heart.classList.add('heart');
+    heart.style.left = Math.random() * 100 + 'vw';
+    document.body.appendChild(heart);
+    setTimeout(() => { heart.remove(); }, 12000);
+  }
+}
+setInterval(createHeart, 1000);
+</script>
+</head>
+<body>
+<h1>Bomboclat Dog 💖</h1>
+<nav>
+  <button onclick="showSection('powody')">100 powodów</button>
+  <button onclick="showSection('piosenka')">Piosenka</button>
+  <button onclick="showSection('zdjecia')">Zdjęcia</button>
+  <button onclick="showSection('list')">List</button>
+</nav>
+
+<div id="powody" class="section active">
+  <h2>100 powodów, za które Cię kocham</h2>
+  <ol>
+<li>Kocham cię Mikołaj bo jesteś moim bomboclatem i nikt cie nie przebije</li>
+<li>Kocham twój śmiech przez który sama sie śmieje</li>
+<li>Kocham to jak patrzysz na mnie z czułością</li>
+<li>Kocham Twoje żarty nawet jak nie są śmieszne</li>
+<li>Kocham cię bo jesteś słodki</li>
+<li>Kocham Twoje niezdarne tańce w kuchni</li>
+<li>Kocham cię za to że jesteś przy mnie</li>
+<li>Kocham cię za to że mnie wpierasz</li>
+<li>Kocham za twoje oczy</li>
+<li>Kocham Twoje głupie miny</li>
+<li>Kocham cie za twoje głosówki</li>
+<li>Kocham cię za twój głos</li>
+<li>Kocham cię za twoje zaufanie do mnie</li>
+<li>Kocham cię za twoją piękność</li>
+<li>Kocham cię za to że sie nie poddajesz</li>
+<li>Kocham cię za to że jesteś silny</li>
+<li>Kocham cię za twój charakter</li>
+<li>Kocham cię za twoje serce</li>
+<li>Kocham cię za to że potrafisz mi wybaczyć</li>
+<li>Kocham cię za to że ty mnie kochasz</li>
+<li>Kocham twój brzuszek♥</li>
+<li>Kocham cię za twój gust muzyczny</li>
+<li>Kocham to jak pięknie potrafisz opisać jak bardzo mnie kochasz</li>
+<li>Kocham twoje prezenciki</li>
+<li>Kocham cię za twoją cierpliwość</li>
+<li>Kocham cię za twoją troskliwość</li>
+<li>Kocham nasze rozmowy</li>
+<li>Kocham cię za to żę zawsze mnie wysłuchasz</li>
+<li>Kocham twoje tiktoki które mi wysyłasz</li>
+<li>Kocham cię za to że o mnie dbasz</li>
+<li>Kocham cię za twój nosek</li>
+<li>Kocham cię za twoje usteczka</li>
+<li>Kocham cię za twoje brwi</li>
+<li>Kocham cię za twoje policzki</li>
+<li>Kocham cię za twoją szczerość</li>
+<li>Kocham cię za twoje rysunki</li>
+<li>Kocham twoje zdjęcia</li>
+<li>Kocham cię za twoją lojalność</li>
+<li>Kocham cię za twoją wrażliwość</li>
+<li>Kocham cię za twoje filmiki</li>
+<li>Kocham twoje rzęski</li>
+<li>Kocham twoje włoski</li>
+<li>Kocham cię za twoje ciekawostki</li>
+<li>Kocham to z jaką pasją opowiadasz mi o grach itp</li>
+<li>Kocham twoją energię</li>
+<li>Kocham cię za to że mnie nie zostawiłeś</li>
+<li>Kocham cię za to że o mnie pamiętasz</li>
+<li>Kocham twoje marzenia</li>
+<li>Kocham to jak sie denerwujesz</li>
+<li>Kocham cię za twoją odwagę</li>
+<li>Kocham to w jaki sposób podchodzisz do pewnych spraw</li>
+<li>Kocham cię za twoje "dobranoc"</li>
+<li>Kocham cię za twoje "Dzień dobry kochanie"</li>
+<li>Kocham to jak do mnie mówisz "Aluś"</li>
+<li>Kocham nasze wspomnienia</li>
+<li>Kocham cię za twoje staranie się</li>
+<li>Kocham cię za twoją motywację</li>
+<li>Kocham twoje komplementy</li>
+<li>Kocham to że we mnie wierzysz</li>
+<li>Kocham cię za twoje wady(chociaż wsm to ich nie masz)</li>
+<li>Kocham cię za to że jesteś sobą</li>
+<li>Kocham nasze wspólne plany</li>
+<li>Kocham cię za to że mnie doceniasz</li>
+<li>Kocham cię za twoje zaangażowanie</li>
+<li>Kocham cię za twoje gesty</li>
+<li>Kocham cię za to że to wszystko nadal nie jest żartem</li>
+<li>Kocham cię bo masz cudowne serduszko</li>
+<li>Kocham cię za twoje rady</li>
+<li>Kocham cię za hell yeah</li>
+<li>Kocham cię bo jesteś cudowny</li>
+<li>Kocham to jak sie na mnie obrażasz</li>
+<li>Kocham to jak bardzo razem jebiemy Michała(jebac Michala)</li>
+<li>Kocham cię za to że zawsze mnie wysłuchujesz</li>
+<li>Kocham cię za to że pamiętasz o drobnostkach</li>
+<li>Kocham cię bo możemy sie razem pośmiać</li>
+<li>Kocham cię bo razem ze mną jesteś dziwny</li>
+<li>Kocham cię bo jesteś słodki</li>
+<li>Kocham cię bo jesteś moim przyjacielem</li>
+<li>Kocham cię bo mnie nie oceniasz</li>
+<li>Kocham cię bo pomagasz ludziom</li>
+<li>Kocham cię bo tak mi sie podoba</li>
+<li>Kocham cię bo mnie nie ignorujesz</li>
+<li>Kocham cię za to że jesteś sobą</li>
+<li>Kocham nasze plany na przyszłość</li>
+<li>Kocham cię bo mogę ci sie wygadać</li>
+<li>Kocham cię za to że dajesz z siebie wszystko</li>
+<li>Kocham to że nie boisz się mówić o emocjach</li>
+<li>Kocham cię bo dbasz o mnie</li>
+<li>Kocham cię za to że wiesz co lubie</li>
+<li>Kocham to jak mnie dotykasz</li>
+<li>Kocham cię bo jesteś dla mnie czuły</li>
+<li>Kocham cię za to że ty kochasz mnie</li>
+<li>Kocham cię bo jesteś jedyny w swoim rodzaju</li>
+<li>Kocham cię bo w twoich ramionach czuje się bezpiecznie</li>
+<li>Kocham nasze randeczki</li>
+<li>Kocham twój wzrost</li>
+<li>Kocham to jak mnie traktujesz</li>
+<li>Kocham twoje muskularne mięśnie</li>
+<li>Kocham twoje stópki</li>
+<li>Kocham twoją dusze</li>
+<li>(BONUS)Kocham cię Mikołaj bo jesteś jedynym chłopakiem który mnie kiedykolwiek i jakkolwiek docenił i prawdziwie pokochał♥</li>
+</ol>
+</div>
+
+<div id="piosenka" class="section">
+  <h2>Piosenka, która mi się z Tobą kojarzy</h2>
+  <p>Kliknij, aby posłuchać:</p>
+  <button onclick="window.open('https://www.youtube.com/watch?v=GkY9Qrx8c6Q','_blank')">🎵 Looking Out For You - Joy Again</button>
+</div>
+
+<div id="zdjecia" class="section">
+  <h2>Nasze zdjęcia 📸</h2>
+  <div class="gallery">
+    <img src="m.jpg" alt="Zdjęcie 1">
+    <img src="m2.jpg" alt="Zdjęcie 2">
+    <img src="m3.jpg" alt="Zdjęcie 3">
+    <img src="m4.jpg" alt="Zdjęcie 4">
+    <img src="m5.jpg" alt="Zdjęcie 5">
+    <img src="m6.jpg" alt="Zdjęcie 6">
+  </div>
+</div>
+
+<div id="list" class="section">
+  <h2>List do Ciebie 💌</h2>
+  <p>Hej słońce,</p>
+  <p>Piszę ten list bo chce żebyś wiedział jak ważny dla mnie jesteś. Trudno jest to wszystko wypowiedzieć bo mam wrażenie że moje słowa nie są wystarczające i nawet w 1% nie opisują tego jak bardzo cie kocham i jak wazny dla mnie jesteś. Teraz już może w 2% spróbuję to opisać ale nie wiem czy sie uda</p>
+  <p>Kiedy cie poznałam Mikuś to nie spodziewałam sie że będziesz kimś z kim będę sie czula bezpiecznie. A jednak jesteśmy tu teraz i czytasz ten list napisany przeze mnie prosto z mojego serca. Minął już rok od kiedy zakochałam sie w tobie po uszy(no troszkę więcej niz rok ale kto by tam patrzył). Mikołaj mam nadzieję że wiesz że jesteś mym spokojem, moim pięknym serduszkiem, moim bezpiecznym miejscem i moim śmiechem. Nikt wcześniej nie sprawił że czułam sie tak doceniona i kochana. Sprawiasz że czuję coś mi nie określonego co nie czułam do 2 listopada 2024 a potem już poszło.</p>
+  <p>Mikuś każda sekunda spędzona z tobą sprawia że zakochuje sie w tobie coraz bardziej. Każda chwila z toba jest wyjątkowa nawet te najmniejsze momenty gdy siedzimy w ciszy albo sie śmiejemy gdy jemu pyszne jedzonko albo gramy w gdy. Te chwile są najlepszymi wspomnieniami jakie mam i mam nadzieję że będzie ich więcej bo właśnie one sprawiają że jestem szczęśliwa.</p>
+  <p>Kocham cie Mikołaj I tylko ciebie będę kochać. Kocham cię za twoja obecność w moim życiu. Kocham cię za Twoje buziaczki. Kocham cię bo potrafisz sprawić że wszystko jest łatwiejsze. Gdy jesteś obok Mikuś nic ani nikogo więcej nie potrzebuję bo dajesz mi wszystko  czego mi potrzeba.</p>
+  <p>Gdy jest ciężko to myśl o tobie daje mi siłę a gdy cie nie ma to tęsknota jest tak ogromna że najlepszy poeta nawet nie może tego opisać ale wiem że warto jest czekać na to żeby sie z toba zobaczyć i znowu być w tych silnych ulubionych ramionach. Jestem bardzo niecierpliwa ale czekam bo wiem że mam kogoś na kim moge polegać kto naprawde mnie kocha i naprawdę we mnie wierzy.</p>
+  <p>Z każdym dniem coraz więcej o tobie wiem i coraz więcej sie o tobie uczę. Wiem co lubisz i jakie masz preferencje. Z każdym dniem coraz bardziej cie kocham. Czasem gdy patrze na ciebie to myśle sobie "Jakim cudem mam tak przewspaniałego chłopaka który mnie kocha?". Wtedy wiem że Bóg mi cie zesłał abym nie była sama i miala kogoś tak bliskiego i cudownego. Naprawde Mikołaj jesteś najwspanialszą osobą jaką spotkałam w życiu i nie wyobrażam sobie życia u boku kogoś innego niż TY.</p>
+  <p>Dziękuję Ci za to że jesteś przy mnie że mnie kochasz i wspierasz każdego dnia. Dziękuję że jesteś osobą przy której czuje sie bezpiecznie. Dziękuję Mikołaj ze przy tobie jestem sobą czyli twoją Alusią</p>
+  <p>Nie wiem Mikołaj co przyniesie przyszłość ale wiem że chcę ją spędzić właśnie z tobą. To właśnie z tobą chce mieć kotka i pieska(i lisa plisssss). Z toba chcę mieć dzieci i z tobą chce sie ożenić i zostać aż do samego końca póki śmierć nas nie rozłączy</p>
+  <p>Twoja Aluś♥</p>
+</div>
+</body>
+</html>
